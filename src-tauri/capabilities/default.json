@@ -1,0 +1,9 @@
+{
+  "$schema": "https://schema.tauri.app/config/2/capability",
+  "identifier": "default",
+  "description": "Capability for the main PAIR window",
+  "windows": ["main"],
+  "permissions": [
+    "core:default"
+  ]
+}
